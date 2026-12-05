@@ -1,4 +1,3 @@
-# flare
 keyboard
 
 ## resources:
